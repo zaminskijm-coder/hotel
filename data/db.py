@@ -11,9 +11,9 @@ USERS = {
     "manager":   ("456", "manager"),
 }
 
-def nid(kind):
+def nid(kind: str) -> int:
     """
-    Створеня нового номера
+    Створення нового номера для списку
     """
     return len(hotel[kind + "s"]) + 1
 
